@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Outfit:wght@100;200;300;400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Outfit", system-ui, sans-serif;
+  --color-gold-50: #fff9f6;
+  --color-gold-100: #fdf0ea;
+  --color-gold-200: #fcdcd3;
+  --color-gold-300: #f5c4b8;
+  --color-gold-400: #e9a293;
+  --color-gold-500: #db7d6b;
+  --color-gold-600: #c15b49;
+  --color-gold-700: #a04030;
+  --color-gold-800: #7f2e21;
+  --color-gold-900: #571e14;
+  
+  --color-rose-50: #fffbfb;
+  --color-rose-100: #ffeef1;
+  --color-rose-200: #fad4db;
+  --color-rose-300: #f6acb8;
+  --color-rose-400: #e88090;
+  --color-rose-500: #d4596b;
+  --color-rose-600: #ba3c4e;
+  --color-rose-700: #992837;
+  --color-rose-800: #781c27;
+  --color-rose-950: #290a0f;
+}
+
+/* Custom Soft Scrollbar with dewy rose colors */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #fffbfa;
+}
+::-webkit-scrollbar-thumb {
+  background: #fad4db;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #d4596b;
+}
+
+/* Luxury animations and glows */
+@keyframes gradient-x {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+.animate-glow-flow {
+  background-size: 200% 200%;
+  animation: gradient-x 8s ease infinite;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+

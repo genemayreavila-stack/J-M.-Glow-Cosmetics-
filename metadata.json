@@ -1,0 +1,6 @@
+{
+  "name": "J & M. Glow Cosmetics",
+  "description": "An interactive, ultra-modern luxury cosmetics storefront and virtual showcase for J & M. Glow Cosmetics, featuring high-end animations, catalog filters, virtual shade matchmaking, and a responsive shopping cart.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
